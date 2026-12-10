@@ -56,7 +56,7 @@ Tools/rebuild_watch_assets.sh --flash-source /path/to/blackbear-flash-asr \
 
 語料有授權、但還沒有真人語音可調參時，把 `--tune-set`／`--tune-audio` 換成 `--tune-later`；之後用 `Tools/tune_watch_lm.py --write` 補調，Release 才會接受。只做開發測試時改用 `--test-only`，Release 一律拒絕這種語言模型。
 
-目前的語料是 Common Voice 的 zh-TW 句子（`server/data/zh-TW`，commit `eb757bc1`，CC0 1.0），約 1.9 萬句、11 萬個 token。這份語料偏小，正式版想要更好的 3-gram，可以加入其他有授權的語料。合成音只用來做 Mac 端的匯出比對，不能拿來調正式版參數。macOS `say` 輸出是 22.05 kHz，高頻幾乎是數位靜音，Mel 的 log 會放大 FP32 誤差，所以要先加約 −80 dBFS 的底噪，否則匯出器的逐 logit 比對會失敗。真人錄音本來就有底噪，不受影響。
+語料越大，3-gram 通常越好；請用有授權的語料並記下來源。合成音只用來做 Mac 端的匯出比對，不能拿來調正式版參數。macOS `say` 輸出是 22.05 kHz，高頻幾乎是數位靜音，Mel 的 log 會放大 FP32 誤差，所以要先加約 −80 dBFS 的底噪，否則匯出器的逐 logit 比對會失敗。真人錄音本來就有底噪，不受影響。
 
 ## 3-gram 語言模型
 

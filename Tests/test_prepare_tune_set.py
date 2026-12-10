@@ -109,7 +109,7 @@ class PrepareTuneSetTests(unittest.TestCase):
         rows = prep.read_prompts(ROOT / "Tests/watch_tune_prompts.tsv")
         self.assertGreaterEqual(len(rows), 50)
         self.assertTrue(all(len(prep.normalize(text)) <= 20 for _, text in rows))
-        corpus = ROOT / ".build/watch-work/corpus-cv"
+        corpus = ROOT / ".build/watch-work/corpus"
         if corpus.exists():
             seen = prep.corpus_lines([corpus])
             self.assertFalse([pid for pid, text in rows if prep.normalize(text) in seen])
