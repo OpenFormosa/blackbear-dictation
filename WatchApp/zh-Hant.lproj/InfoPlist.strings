@@ -1,0 +1,3 @@
+/* The app is written in Traditional Chinese. This localization makes iOS use zh-Hant for system text
+   (Cancel buttons, dates, the share sheet) and lists the language on the App Store. */
+"CFBundleDisplayName" = "黑熊聽寫";

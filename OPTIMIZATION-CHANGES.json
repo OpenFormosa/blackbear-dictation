@@ -1,0 +1,146 @@
+{
+  "AUDIO-EVIDENCE.md": {
+    "baseline": null,
+    "candidate": "ec126476c2787175d158603a159d0a5a0bf0cc6ca167597296537a8939b6ce54"
+  },
+  "App/BlackBearControls.swift": {
+    "baseline": "ca407d9c3413993a250eaa81788fd43bf134309391d8af67902b35ecbbf69796",
+    "candidate": "1357577ff1f0e115e6a46acc4b0fc060780d6d87700b7158cd28a740968beb06"
+  },
+  "App/BlackBearDownload.swift": {
+    "baseline": null,
+    "candidate": "fb114fe93387eee7f16e9238ed28544ddc0e43dd8883a9148f1a521fe5a63057"
+  },
+  "App/BlackBearLocalApp.swift": {
+    "baseline": "db84da816604e7856a603ce753e61ded79f98625a326d67d0481a822e2475bd6",
+    "candidate": "b57ec530058665f8c1b3d0e4eaee7f945fe799efa68dc6ac2d661d218c6b4c33"
+  },
+  "App/Exchange.swift": {
+    "baseline": "893d30678753170b551960fdd2140d1342df5763f49f70a81fc3e9a5ae2bb5b9",
+    "candidate": "eb1ceacacd246e4baac69845b5103ef75fcb447cee85f43d5e17778f3ae1082b"
+  },
+  "App/NativeRecognition.swift": {
+    "baseline": "b07c4b4b6844909c05260eb9ec7377114b0e3deda35e8d0630ba366099a154da",
+    "candidate": "875c8d04a5ca2794890a1893659703c2b17ea0865e575b238b6b8df0f48579be"
+  },
+  "App/ProductViews.swift": {
+    "baseline": "803e159b5d75829eba394b5101815dd5ac337b2147eef89220066abf1a18c8fa",
+    "candidate": "e08553dc75869b61a6da878c3e16b26fca78f569786d7cd38c35b9e8f3d7582a"
+  },
+  "App/Workspace.swift": {
+    "baseline": "2791f336613bbbcaf6311b7a10825c803232b906dacccb6d6e655d40696a1248",
+    "candidate": "d5a96c5b6f701b82ffb4a7ed02c44e7d1734139cf9d211ec1dd63f911df2b5e0"
+  },
+  "BUNDLED-RELEASE.md": {
+    "baseline": null,
+    "candidate": "bf02a2cdc93fffc9ce3a96bec594c94347df637e26adf84a2d12e7cbeca6c064"
+  },
+  "BlackBearLocal.xcodeproj/project.pbxproj": {
+    "baseline": "9f5ef8b1d5d0d85f2bb076325a12079240f94436b42d709652bea7c527e1978e",
+    "candidate": "086a9d67ff0ea1ba9b86b6cfbfb16986aaaa64912300d9be93086cf7096b357d"
+  },
+  "Core/Transcript.swift": {
+    "baseline": "c08bf5c53651167b011240a137baab4ee781e74c370b72dd6d2e988e5136bea1",
+    "candidate": "065803b2d4e7524ef7b3c6429706310829cb6b86c20e6e5841e2207aab5f7d12"
+  },
+  "LONG-RECORDING.md": {
+    "baseline": null,
+    "candidate": "83fa52cbecaeafd2b508465049f1ebf1452d6df13e1cfce4bb069d0f6dc79d86"
+  },
+  "NATIVE.md": {
+    "baseline": "ebffc6cab4a197c9e552a5f943e02c2020a3bddafb8817ad55831873aaa3440d",
+    "candidate": "5fa6627c02d70ff44625bb4a5da779f4b2314545ecc9149f62434501213df514"
+  },
+  "NativeCore/NativeAcoustic.swift": {
+    "baseline": "72549faaa83b855822286c21734bc79847279135745510698f6903f1a3c27628",
+    "candidate": "b36a2100256f81a16ecbead6c351b88d55db3a1375511e330bda0088fd409178"
+  },
+  "NativeCore/NativeBarbet.swift": {
+    "baseline": "e7313f411098e945a109b4b99a251eec57f5122198ef836c253ca575b384a662",
+    "candidate": "b14a46b7d04c1537097013c64b8ea7414362a33537ba1162a079d08293ea01ea"
+  },
+  "OPTIMIZATION.md": {
+    "baseline": null,
+    "candidate": "7a8648e20ad910528c04089a078f6f7183c6ba81fe2afe20c189ebc8cfdfbac3"
+  },
+  "README.md": {
+    "baseline": "d4e87edc70e5d6299fd71c2b6c1ca331838bd981f4e8cb09a09085ec47b579ce",
+    "candidate": "77fa1c740f6f8ca85719c878e642fc7138cd27142f11b3630fca6f0d1d6a615c"
+  },
+  "TAIWAN-MARKET.md": {
+    "baseline": null,
+    "candidate": "61b18cbcfb5d2fd6cffb4503e7247ea564d056fa15cd9f8ee9e076aa2ed6d85d"
+  },
+  "Tests/CoreChecks.swift": {
+    "baseline": "b5db71b052bec87e32e2a12b64a741b6ee45e93098e96800e7501cbffaea8e71",
+    "candidate": "05c708829c20a5f5b0c0d88eae07bc24410660ce26f7a422f28c6621a6926b47"
+  },
+  "Tests/NativeVerifier.swift": {
+    "baseline": "b1514302bc71a0e0077304cb421dbeed5e310719f8a5ea8f583694203ad4146f",
+    "candidate": "0089be60e7be281d9d89055e3cffc76f09416647e283dacdfa80cf247cc55049"
+  },
+  "Tests/ProductUITests.swift": {
+    "baseline": "5a0f4bafbdfc959532aeaf1b07bf1c11669104fcbdedfb7c6214b842a6c07699",
+    "candidate": "1b620a3399f680e95b5b1d7898f046c32ee4e8807d8981e1ab77c503ddd5256b"
+  },
+  "Tests/taiwan_field_plan.json": {
+    "baseline": null,
+    "candidate": "69b603314d6f1505c92cd528c411c7ade1a518ab784dba54e220a3413c208d10"
+  },
+  "Tests/test_embedded_pack.py": {
+    "baseline": null,
+    "candidate": "7986c7e370addc289922566fe556d429dbbfb7ebf4ecab2682387dc59e774788"
+  },
+  "Tests/test_optimization.py": {
+    "baseline": null,
+    "candidate": "f57f5e14faf42d789950e859b94e7fa3e5555be5e4b3f9736391fa6bc5f76d38"
+  },
+  "Tests/test_taiwan_benchmark.py": {
+    "baseline": null,
+    "candidate": "185e26faa18733a70b8b769a647ed5fffffd9011fac88fcf2dd07daa9efbb344"
+  },
+  "Tools/build_bundled_dev.sh": {
+    "baseline": null,
+    "candidate": "6a34a193f3c83806be1c613f0ef53dca12429066e159e582223b59f1b51482bf"
+  },
+  "Tools/check_long_capture_io.py": {
+    "baseline": null,
+    "candidate": "0dcbcdb08bdc69f247dd14e5510b5217aa88c66e87da1cf9cd1587a76ec6b39c"
+  },
+  "Tools/compare_phone_benchmark.py": {
+    "baseline": null,
+    "candidate": "4be7a9c6dcbcc829028c62c187d533ca2aa1feb515ccb8fd3c1e96c64b4d01e7"
+  },
+  "Tools/compress_native_encoder.py": {
+    "baseline": null,
+    "candidate": "f0e38fc1251d3cf93fcf419a55216c8ea0b0c39b0c5128ae7fbd5d61da05d2d3"
+  },
+  "Tools/embed_bundle_model.sh": {
+    "baseline": null,
+    "candidate": "ae326a85444be4f2844dbe86fea41c9a8e8fdb9600f65cc179637f71e41b217a"
+  },
+  "Tools/package_embedded_model.py": {
+    "baseline": null,
+    "candidate": "d7357270f3d3499e5984805d23b8c18c17a51220fb06966b07080cd934ab6e03"
+  },
+  "Tools/prepare_phone_download.py": {
+    "baseline": null,
+    "candidate": "6e9765efdc24ddc24bc09ab70a09467cd2acef0135febc6a5ff8f59d7a266362"
+  },
+  "Tools/project.rb": {
+    "baseline": "0a022c9483502c31104d4b21b2129ecc7a3cabbe1ab6c76b3b8fcd43270d0c32",
+    "candidate": "3490a136ed8c16cdf4afc65688ca00b97388298e9db4200f94ba0ad3f699bd4e"
+  },
+  "Tools/quantize_native_decoder.py": {
+    "baseline": null,
+    "candidate": "e64799ec33af656b49f82d6b0f2eeee10f9d11c2cd59716dfa6bac9f3861fe8e"
+  },
+  "Tools/stage_native_pack.py": {
+    "baseline": "a532a10896254530c453fe5a317a2ebf02013054f1c3edd760e9c63e78bbb8ee",
+    "candidate": "a3d0391e1412ff9898f853f81ebd26063e602388f375493c6d1fb773673ec55b"
+  },
+  "Tools/taiwan_benchmark.py": {
+    "baseline": null,
+    "candidate": "ea99caf4a7287a3c62acc4d2cdb5d73efa53ae866b81b7977dddd5529cb52f05"
+  }
+}

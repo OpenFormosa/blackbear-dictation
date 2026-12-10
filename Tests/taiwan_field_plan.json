@@ -1,0 +1,9 @@
+[
+  {"id":"zh/station","intent":"台灣華語逐字稿","recording_task":"用台灣華語說從臺北車站到大稻埕的集合時間，包含民國年份，不要提高雄。","expected_forms":[["臺北車站","台北車站"],["大稻埕"]],"never_spoken_forms":[["高雄車站"]]},
+  {"id":"mixed/research","intent":"華語逐字轉錄，保留口頭英文原詞","recording_task":"兩人用台灣華語討論 OpenFormosa 的 API，短暫插入英文；不要提 OpenAI。","expected_forms":[["OpenFormosa"],["API"]],"never_spoken_forms":[["OpenAI"]]},
+  {"id":"nan/oral-history","intent":"忠實的繁體華語字幕，不要求台羅或台語漢字","recording_task":"請一位台語流利且同意錄音的人以平常台語介紹鹿港與家人回憶，不要提淡水。請雙語評審先擬定重點語意。","expected_forms":[["鹿港"]],"never_spoken_forms":[["淡水"]]},
+  {"id":"mixed/noise","intent":"混講訪談可交付的字幕及原音定位","recording_task":"在可控制的背景噪音，用台灣華語夾台語和英文討論臺南東區的採訪，記錄主要句子的時間。","expected_forms":[["臺南東區","台南東區"]],"never_spoken_forms":[["臺中東區","台中東區"]]},
+  {"id":"zh/long-handoff","intent":"可交付逐字稿和 SRT；記錄人工校正用時","recording_task":"以有同意的測試者錄 45 分鐘華語訪談，包含 20 秒靜音、連續說話、臺南／台大／API、自然重複詞與靠近切段的關鍵字。飛航模式測新增、匯入、原音、存檔及匯出；模擬來電中斷並續轉，人工核對片段前後無漏字、無重複，以及 SRT 時間單調且能對回原音。","expected_forms":[["臺南","台南"],["台大","臺大"],["API"]],"never_spoken_forms":[]},
+  {"id":"mixed/hotwords-confusable","intent":"不把未出現的熱詞寫進整場逐字稿","recording_task":"念「我們先進行 Q&A。每股虧損 1.17 元，員工 372 人。」詞表保存國喬、QoQ、EBITDA，只在另一個真的念到國喬的片段手動選國喬重轉；確認不用採納候選就不會改稿。","expected_forms":[["Q&A","QA","Q and A"],["1.17 元","1.17元"],["372 人","372人"]],"never_spoken_forms":[["QoQ"],["EBITDA"],["國喬"],["1.17 億元","1.17億元"],["372 億人","372億人"]]},
+  {"id":"nan/no-prompt-decoys","intent":"有詞表仍忠於台語錄音，不自行補入名稱","recording_task":"用自然台語談鹿港，詞表另外存淡水、OpenFormosa。留一段完全沒說話的空白，逐一檢查即時預覽及正式稿，另在真機保存原音待回聽。","expected_forms":[["鹿港"]],"never_spoken_forms":[["淡水"],["OpenFormosa"]]}
+]

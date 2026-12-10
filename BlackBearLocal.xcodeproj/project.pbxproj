@@ -1,0 +1,1037 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C9233F2133FC91B5798EBBE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BEA22B684B464B0F9BF935BB /* Foundation.framework */; };
+		112307D21FB2164AF52F6A29 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 39C86A7EA1BAD8BC316CAFE5 /* Assets.xcassets */; };
+		12AFA6376734717F0DF7CD85 /* MonkeyUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E353595352FCE34EF1452FF3 /* MonkeyUITests.swift */; };
+		182EA640380914BF16143BE6 /* WatchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B80B04A5D49C702F71388C4A /* WatchUITests.swift */; };
+		24A076DF49745007DEF8BE9D /* NativeAcoustic.swift in Sources */ = {isa = PBXBuildFile; fileRef = C160F63C88BAE132D74F8061 /* NativeAcoustic.swift */; };
+		271DC1E0998FB91E31F89144 /* Exchange.swift in Sources */ = {isa = PBXBuildFile; fileRef = B573185BFB42D589F005D824 /* Exchange.swift */; };
+		3249FFF0595EFB83936F21FA /* BlackBearWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9829F539A5A820612141306 /* BlackBearWatchApp.swift */; };
+		41DC7B9C417BCF5CF5CB5BB4 /* FlashBeamSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F083530E98991D241ADB784 /* FlashBeamSearch.swift */; };
+		53823152AD48ACC1DBB96984 /* FlashWatchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42ECA97F317E0C00EAD965E9 /* FlashWatchEngine.swift */; };
+		582568DC6E065ED445EA340B /* BlackBearWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 8254FED53201383528D46BBB /* BlackBearWatch.app */; };
+		588FC9C55A09AB221705FE60 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A486A0E6A91488CB0BCE0009 /* Cocoa.framework */; };
+		58FFC556279F1560CDB21A79 /* PangolinBPE.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E14C7B2F0129F228E30B182 /* PangolinBPE.swift */; };
+		613213226379997CBDB37F20 /* LiveCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A97D2434A3BCC6E242F8FE /* LiveCapture.swift */; };
+		6A22D84C2032512D5BCE82D5 /* NativeAcoustic.swift in Sources */ = {isa = PBXBuildFile; fileRef = C160F63C88BAE132D74F8061 /* NativeAcoustic.swift */; };
+		6F6D806733D2400E37139372 /* Transcript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AABC15C45E2865266B215E1 /* Transcript.swift */; };
+		7ABBB9D5E91D30D9F990FF2F /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DC5FE5E6A16EAC203894FA3 /* Workspace.swift */; };
+		7C394190DA8D568716B2544C /* ProductUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A3487B37EBE49F25228E94 /* ProductUITests.swift */; };
+		83DB2950629AFFFC747C38FD /* UXTourUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C9E541021BE62D53C78B481 /* UXTourUITests.swift */; };
+		843E340C85E3890613128536 /* NativeBarbet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30A5947D50FFE1279E7CA220 /* NativeBarbet.swift */; };
+		8556858DD50ED310EE78A229 /* WatchPacket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B5B25DF7579688CBCA21EE1 /* WatchPacket.swift */; };
+		88ADE3B7ADDAC48B0261DB70 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = D9AAA67AE760E31E13F5AAC3 /* InfoPlist.strings */; };
+		9DA527019F3149B30BA25BB2 /* NativeRecognition.swift in Sources */ = {isa = PBXBuildFile; fileRef = B27EACAD6D01A17A0C19D494 /* NativeRecognition.swift */; };
+		A3A536C525FCD4DEA1638717 /* ProductViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02BE1879BDCDBC25753A84F9 /* ProductViews.swift */; };
+		A45EB934141DE3BE3B10B0FD /* WatchDraftViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A9E297AF48F5D5827B279B6 /* WatchDraftViews.swift */; };
+		A60224EC351CC87C5602F002 /* BlackBearDownload.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60224EC351CC87C5602F001 /* BlackBearDownload.swift */; };
+		A83E570C3FE2CA76785CD91F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A8922C0D25512660884BC97A /* InfoPlist.strings */; };
+		B2084421698F336C766C773C /* WatchInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9F0B3930EF6162EEBAC00F /* WatchInbox.swift */; };
+		B6952FBEA8DED5B1772B3C27 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6571220689679AF314435B56 /* Foundation.framework */; };
+		BA100010F44087C5602F0002 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BA100010F44087C5602F0001 /* PrivacyInfo.xcprivacy */; };
+		C39E95898B6396A51CB0E750 /* NativeBarbet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30A5947D50FFE1279E7CA220 /* NativeBarbet.swift */; };
+		C4DFBE6177B12F9332E35326 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8BADB8A1136EFCBFD5F7BBC6 /* Assets.xcassets */; };
+		D2AFC9EDC932D6428CAC967B /* BlackBearControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7BC3571AEC5379A8AE2BAA6 /* BlackBearControls.swift */; };
+		D31EAF102DA1B06A6B06EFF1 /* FlashCTC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8077B85101E3402B1DDA5E3D /* FlashCTC.swift */; };
+		DD842D925664D4554029E8BB /* MLX in Frameworks */ = {isa = PBXBuildFile; productRef = 5CD1834DDF87F92644A69BBB /* MLX */; };
+		DE19D85960808634759C29EE /* NativeVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA07B50ADDD675811874A9DA /* NativeVerifier.swift */; };
+		E16AA47FC955E5D4865CF85F /* AudioIssue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6694BEE7AC9B5F014718826E /* AudioIssue.swift */; };
+		E6E79FDF8E9EEEBE6E677793 /* BlackBearLocalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69C5F58BD5A4D57837CEC11A /* BlackBearLocalApp.swift */; };
+		ED1C04A121E5996F0614CF3D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BEA22B684B464B0F9BF935BB /* Foundation.framework */; };
+		F012511F6D3B248859DB44B6 /* WatchPacket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B5B25DF7579688CBCA21EE1 /* WatchPacket.swift */; };
+		FA115BC320361E451961EFC5 /* MLX in Frameworks */ = {isa = PBXBuildFile; productRef = F686D3D9EE2F5124A35FF541 /* MLX */; };
+		FCB1AB64F030C4B5CDD0A51A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6571220689679AF314435B56 /* Foundation.framework */; };
+		FE2FB030A4D0841CB8048CFA /* PangolinBPE.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E14C7B2F0129F228E30B182 /* PangolinBPE.swift */; };
+		FE9B77DEACCACDED52FE182F /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97983E43D51D85DCFCF4F545 /* WatchLink.swift */; };
+		FF5A37D8F2B8864C623952EA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C3E64D480C9C480424D702C5 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		99A3774579B7F9CF8CD9CF93 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C509461C9794FB54C92FAB1A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E10BBDB02F8CD62CEC1D383;
+			remoteInfo = BlackBearWatch;
+		};
+		D5F10B3A7A46842E2994D690 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C509461C9794FB54C92FAB1A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E10BBDB02F8CD62CEC1D383;
+			remoteInfo = BlackBearWatch;
+		};
+		EED295CC59800F96713AA922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C509461C9794FB54C92FAB1A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B9D23ED12F685D08A392DB4C;
+			remoteInfo = BlackBearLocal;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		660B9274239B9F1BD4554186 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				582568DC6E065ED445EA340B /* BlackBearWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02BE1879BDCDBC25753A84F9 /* ProductViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProductViews.swift; sourceTree = "<group>"; };
+		0F083530E98991D241ADB784 /* FlashBeamSearch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FlashBeamSearch.swift; sourceTree = "<group>"; };
+		30A5947D50FFE1279E7CA220 /* NativeBarbet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NativeBarbet.swift; sourceTree = "<group>"; };
+		39C86A7EA1BAD8BC316CAFE5 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3A9F0B3930EF6162EEBAC00F /* WatchInbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchInbox.swift; sourceTree = "<group>"; };
+		3AABC15C45E2865266B215E1 /* Transcript.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Transcript.swift; sourceTree = "<group>"; };
+		42ECA97F317E0C00EAD965E9 /* FlashWatchEngine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FlashWatchEngine.swift; sourceTree = "<group>"; };
+		48EBF15084AC8A2D498AE78E /* zh-Hant */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		51A3487B37EBE49F25228E94 /* ProductUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProductUITests.swift; sourceTree = "<group>"; };
+		5DC5FE5E6A16EAC203894FA3 /* Workspace.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+		5E14C7B2F0129F228E30B182 /* PangolinBPE.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PangolinBPE.swift; sourceTree = "<group>"; };
+		6571220689679AF314435B56 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		6694BEE7AC9B5F014718826E /* AudioIssue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AudioIssue.swift; sourceTree = "<group>"; };
+		69C5F58BD5A4D57837CEC11A /* BlackBearLocalApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlackBearLocalApp.swift; sourceTree = "<group>"; };
+		6B5B25DF7579688CBCA21EE1 /* WatchPacket.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchPacket.swift; sourceTree = "<group>"; };
+		6C9E541021BE62D53C78B481 /* UXTourUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UXTourUITests.swift; sourceTree = "<group>"; };
+		775CB2EB9CD7FFB5534DFF00 /* BlackBearWatchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlackBearWatchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8077B85101E3402B1DDA5E3D /* FlashCTC.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FlashCTC.swift; sourceTree = "<group>"; };
+		8254FED53201383528D46BBB /* BlackBearWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlackBearWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A9E297AF48F5D5827B279B6 /* WatchDraftViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchDraftViews.swift; sourceTree = "<group>"; };
+		8BADB8A1136EFCBFD5F7BBC6 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8CFB05DE3198C205CE7FFDB2 /* zh-Hant */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		97983E43D51D85DCFCF4F545 /* WatchLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
+		A1A97D2434A3BCC6E242F8FE /* LiveCapture.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LiveCapture.swift; sourceTree = "<group>"; };
+		A449CD7A8A37CD3040A03438 /* BlackBearLocal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlackBearLocal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A486A0E6A91488CB0BCE0009 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		A60224EC351CC87C5602F001 /* BlackBearDownload.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlackBearDownload.swift; sourceTree = "<group>"; };
+		B27EACAD6D01A17A0C19D494 /* NativeRecognition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NativeRecognition.swift; sourceTree = "<group>"; };
+		B573185BFB42D589F005D824 /* Exchange.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Exchange.swift; sourceTree = "<group>"; };
+		B80B04A5D49C702F71388C4A /* WatchUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchUITests.swift; sourceTree = "<group>"; };
+		BA100010F44087C5602F0001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		BD85E92340C81429372A7A6F /* NativeVerifier */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = text; path = NativeVerifier; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEA22B684B464B0F9BF935BB /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS7.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		C160F63C88BAE132D74F8061 /* NativeAcoustic.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NativeAcoustic.swift; sourceTree = "<group>"; };
+		C3E64D480C9C480424D702C5 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C9829F539A5A820612141306 /* BlackBearWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlackBearWatchApp.swift; sourceTree = "<group>"; };
+		D24B8F4FDAA001113664DC99 /* BlackBearUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlackBearUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7BC3571AEC5379A8AE2BAA6 /* BlackBearControls.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlackBearControls.swift; sourceTree = "<group>"; };
+		DA07B50ADDD675811874A9DA /* NativeVerifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NativeVerifier.swift; sourceTree = "<group>"; };
+		E353595352FCE34EF1452FF3 /* MonkeyUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MonkeyUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0F7A63B0A8A20F7C7919FF13 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED1C04A121E5996F0614CF3D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3DDC2B644BE8B2B0327D1ABB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FCB1AB64F030C4B5CDD0A51A /* Foundation.framework in Frameworks */,
+				DD842D925664D4554029E8BB /* MLX in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		650F69FB74D75F8287B76F4D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6952FBEA8DED5B1772B3C27 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA83271EBA7A4010A270F614 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C9233F2133FC91B5798EBBE /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD2728B91B0F155AC5DE745A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				588FC9C55A09AB221705FE60 /* Cocoa.framework in Frameworks */,
+				FA115BC320361E451961EFC5 /* MLX in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00BA998F453CC452156E7AB8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4FA3485491491A08E50014C8 /* iOS */,
+				6318F84B9A900AE9E3936DCE /* OS X */,
+				D8852298649E66A8A2B08FB8 /* watchOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2BD4AF5128C8B4C520A69A04 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				3AABC15C45E2865266B215E1 /* Transcript.swift */,
+				6B5B25DF7579688CBCA21EE1 /* WatchPacket.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		2DE4271959844430E0B1F4E4 = {
+			isa = PBXGroup;
+			children = (
+				76E181D4BDA439EE5D4DE3C1 /* Products */,
+				00BA998F453CC452156E7AB8 /* Frameworks */,
+				8C4A231D433A83A7C53CF67A /* App */,
+				2BD4AF5128C8B4C520A69A04 /* Core */,
+				7DB4F7E5C34620FD44767C10 /* NativeCore */,
+				B64FC88157B618B3138372CE /* Verifier */,
+				98C1ACE92F8CB23CF662A75B /* UI Tests */,
+				60F4838E4AA1445B1D79A568 /* WatchApp */,
+			);
+			sourceTree = "<group>";
+		};
+		4FA3485491491A08E50014C8 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				6571220689679AF314435B56 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		60F4838E4AA1445B1D79A568 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				C9829F539A5A820612141306 /* BlackBearWatchApp.swift */,
+				8077B85101E3402B1DDA5E3D /* FlashCTC.swift */,
+				42ECA97F317E0C00EAD965E9 /* FlashWatchEngine.swift */,
+				8BADB8A1136EFCBFD5F7BBC6 /* Assets.xcassets */,
+				C3E64D480C9C480424D702C5 /* PrivacyInfo.xcprivacy */,
+				0F083530E98991D241ADB784 /* FlashBeamSearch.swift */,
+				97983E43D51D85DCFCF4F545 /* WatchLink.swift */,
+				D9AAA67AE760E31E13F5AAC3 /* InfoPlist.strings */,
+			);
+			name = WatchApp;
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		6318F84B9A900AE9E3936DCE /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				A486A0E6A91488CB0BCE0009 /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		76E181D4BDA439EE5D4DE3C1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A449CD7A8A37CD3040A03438 /* BlackBearLocal.app */,
+				BD85E92340C81429372A7A6F /* NativeVerifier */,
+				D24B8F4FDAA001113664DC99 /* BlackBearUITests.xctest */,
+				8254FED53201383528D46BBB /* BlackBearWatch.app */,
+				775CB2EB9CD7FFB5534DFF00 /* BlackBearWatchUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7DB4F7E5C34620FD44767C10 /* NativeCore */ = {
+			isa = PBXGroup;
+			children = (
+				C160F63C88BAE132D74F8061 /* NativeAcoustic.swift */,
+				30A5947D50FFE1279E7CA220 /* NativeBarbet.swift */,
+				5E14C7B2F0129F228E30B182 /* PangolinBPE.swift */,
+			);
+			path = NativeCore;
+			sourceTree = "<group>";
+		};
+		8C4A231D433A83A7C53CF67A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6694BEE7AC9B5F014718826E /* AudioIssue.swift */,
+				D7BC3571AEC5379A8AE2BAA6 /* BlackBearControls.swift */,
+				A60224EC351CC87C5602F001 /* BlackBearDownload.swift */,
+				BA100010F44087C5602F0001 /* PrivacyInfo.xcprivacy */,
+				69C5F58BD5A4D57837CEC11A /* BlackBearLocalApp.swift */,
+				B573185BFB42D589F005D824 /* Exchange.swift */,
+				A1A97D2434A3BCC6E242F8FE /* LiveCapture.swift */,
+				B27EACAD6D01A17A0C19D494 /* NativeRecognition.swift */,
+				02BE1879BDCDBC25753A84F9 /* ProductViews.swift */,
+				5DC5FE5E6A16EAC203894FA3 /* Workspace.swift */,
+				39C86A7EA1BAD8BC316CAFE5 /* Assets.xcassets */,
+				3A9F0B3930EF6162EEBAC00F /* WatchInbox.swift */,
+				8A9E297AF48F5D5827B279B6 /* WatchDraftViews.swift */,
+				A8922C0D25512660884BC97A /* InfoPlist.strings */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		98C1ACE92F8CB23CF662A75B /* UI Tests */ = {
+			isa = PBXGroup;
+			children = (
+				51A3487B37EBE49F25228E94 /* ProductUITests.swift */,
+				E353595352FCE34EF1452FF3 /* MonkeyUITests.swift */,
+				B80B04A5D49C702F71388C4A /* WatchUITests.swift */,
+				6C9E541021BE62D53C78B481 /* UXTourUITests.swift */,
+			);
+			name = "UI Tests";
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		B64FC88157B618B3138372CE /* Verifier */ = {
+			isa = PBXGroup;
+			children = (
+				DA07B50ADDD675811874A9DA /* NativeVerifier.swift */,
+			);
+			name = Verifier;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		D8852298649E66A8A2B08FB8 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				BEA22B684B464B0F9BF935BB /* Foundation.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A6561B4071B003BCFDEF3AD /* BlackBearWatchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38C21F84D9A767B4B797EA11 /* Build configuration list for PBXNativeTarget "BlackBearWatchUITests" */;
+			buildPhases = (
+				C1398278F5B33CAE9D0E0657 /* Sources */,
+				AA83271EBA7A4010A270F614 /* Frameworks */,
+				9895F9F76E6BF69C27A209C9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				84B81FB0BC9E6A299EDE855F /* PBXTargetDependency */,
+			);
+			name = BlackBearWatchUITests;
+			productName = BlackBearWatchUITests;
+			productReference = 775CB2EB9CD7FFB5534DFF00 /* BlackBearWatchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		39E94CF5DAA41DB97950013B /* BlackBearUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B74BDAE8E24723B9B904B98 /* Build configuration list for PBXNativeTarget "BlackBearUITests" */;
+			buildPhases = (
+				81BB063C7DE0A50FD81B9815 /* Sources */,
+				650F69FB74D75F8287B76F4D /* Frameworks */,
+				8D0A4C68EDA304B300577517 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E47D082728C2EE53A1C74B6 /* PBXTargetDependency */,
+			);
+			name = BlackBearUITests;
+			productName = BlackBearUITests;
+			productReference = D24B8F4FDAA001113664DC99 /* BlackBearUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		7E10BBDB02F8CD62CEC1D383 /* BlackBearWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDD54FF765691DDDB4F1CA04 /* Build configuration list for PBXNativeTarget "BlackBearWatch" */;
+			buildPhases = (
+				2D01FCB3737FA192B6D99670 /* Sources */,
+				0F7A63B0A8A20F7C7919FF13 /* Frameworks */,
+				9A65D0342360A241BE990F3F /* Resources */,
+				1CE9DFBEDBD23FE450B9B6D0 /* Embed verified BlackBear Flash */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlackBearWatch;
+			productName = BlackBearWatch;
+			productReference = 8254FED53201383528D46BBB /* BlackBearWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A314D8BE94C13C3566F391EB /* NativeVerifier */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 932C4C1492ED1C53C9D29604 /* Build configuration list for PBXNativeTarget "NativeVerifier" */;
+			buildPhases = (
+				2ECDEAAF755B7DE1138D03F1 /* Sources */,
+				BD2728B91B0F155AC5DE745A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NativeVerifier;
+			packageProductDependencies = (
+				F686D3D9EE2F5124A35FF541 /* MLX */,
+			);
+			productName = NativeVerifier;
+			productReference = BD85E92340C81429372A7A6F /* NativeVerifier */;
+			productType = "com.apple.product-type.tool";
+		};
+		B9D23ED12F685D08A392DB4C /* BlackBearLocal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD4B50D8DA0DB95EFE817FD3 /* Build configuration list for PBXNativeTarget "BlackBearLocal" */;
+			buildPhases = (
+				B98BA998334FEE89EA4586AA /* Sources */,
+				3DDC2B644BE8B2B0327D1ABB /* Frameworks */,
+				F8ED2E51A61F966DCE44B43C /* Resources */,
+				A60224EC351CC87C5602F003 /* Embed signed BlackBear model */,
+				660B9274239B9F1BD4554186 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				12A18B1B2C3BC5142DF387BC /* PBXTargetDependency */,
+			);
+			name = BlackBearLocal;
+			packageProductDependencies = (
+				5CD1834DDF87F92644A69BBB /* MLX */,
+			);
+			productName = BlackBearLocal;
+			productReference = A449CD7A8A37CD3040A03438 /* BlackBearLocal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C509461C9794FB54C92FAB1A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					39E94CF5DAA41DB97950013B = {
+						TestTargetID = B9D23ED12F685D08A392DB4C;
+					};
+				};
+			};
+			buildConfigurationList = AC0D009423E2004F51BC9BF0 /* Build configuration list for PBXProject "BlackBearLocal" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hant",
+				Base,
+			);
+			mainGroup = 2DE4271959844430E0B1F4E4;
+			packageReferences = (
+				E22B2D098E64E5B645C60656 /* XCLocalSwiftPackageReference "LocalSwiftPackageReference" */,
+			);
+			productRefGroup = 76E181D4BDA439EE5D4DE3C1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B9D23ED12F685D08A392DB4C /* BlackBearLocal */,
+				A314D8BE94C13C3566F391EB /* NativeVerifier */,
+				39E94CF5DAA41DB97950013B /* BlackBearUITests */,
+				7E10BBDB02F8CD62CEC1D383 /* BlackBearWatch */,
+				0A6561B4071B003BCFDEF3AD /* BlackBearWatchUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D0A4C68EDA304B300577517 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9895F9F76E6BF69C27A209C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A65D0342360A241BE990F3F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4DFBE6177B12F9332E35326 /* Assets.xcassets in Resources */,
+				FF5A37D8F2B8864C623952EA /* PrivacyInfo.xcprivacy in Resources */,
+				88ADE3B7ADDAC48B0261DB70 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F8ED2E51A61F966DCE44B43C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				112307D21FB2164AF52F6A29 /* Assets.xcassets in Resources */,
+				BA100010F44087C5602F0002 /* PrivacyInfo.xcprivacy in Resources */,
+				A83E570C3FE2CA76785CD91F /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1CE9DFBEDBD23FE450B9B6D0 /* Embed verified BlackBear Flash */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Embed verified BlackBear Flash";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "exec /bin/bash \"$SRCROOT/Tools/embed_watch_flash.sh\"";
+		};
+		A60224EC351CC87C5602F003 /* Embed signed BlackBear model */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Embed signed BlackBear model";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "exec /bin/bash \"$SRCROOT/Tools/embed_bundle_model.sh\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2D01FCB3737FA192B6D99670 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3249FFF0595EFB83936F21FA /* BlackBearWatchApp.swift in Sources */,
+				D31EAF102DA1B06A6B06EFF1 /* FlashCTC.swift in Sources */,
+				53823152AD48ACC1DBB96984 /* FlashWatchEngine.swift in Sources */,
+				41DC7B9C417BCF5CF5CB5BB4 /* FlashBeamSearch.swift in Sources */,
+				FE9B77DEACCACDED52FE182F /* WatchLink.swift in Sources */,
+				8556858DD50ED310EE78A229 /* WatchPacket.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2ECDEAAF755B7DE1138D03F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24A076DF49745007DEF8BE9D /* NativeAcoustic.swift in Sources */,
+				C39E95898B6396A51CB0E750 /* NativeBarbet.swift in Sources */,
+				58FFC556279F1560CDB21A79 /* PangolinBPE.swift in Sources */,
+				DE19D85960808634759C29EE /* NativeVerifier.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81BB063C7DE0A50FD81B9815 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C394190DA8D568716B2544C /* ProductUITests.swift in Sources */,
+				12AFA6376734717F0DF7CD85 /* MonkeyUITests.swift in Sources */,
+				83DB2950629AFFFC747C38FD /* UXTourUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B98BA998334FEE89EA4586AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E16AA47FC955E5D4865CF85F /* AudioIssue.swift in Sources */,
+				D2AFC9EDC932D6428CAC967B /* BlackBearControls.swift in Sources */,
+				A60224EC351CC87C5602F002 /* BlackBearDownload.swift in Sources */,
+				E6E79FDF8E9EEEBE6E677793 /* BlackBearLocalApp.swift in Sources */,
+				271DC1E0998FB91E31F89144 /* Exchange.swift in Sources */,
+				613213226379997CBDB37F20 /* LiveCapture.swift in Sources */,
+				9DA527019F3149B30BA25BB2 /* NativeRecognition.swift in Sources */,
+				A3A536C525FCD4DEA1638717 /* ProductViews.swift in Sources */,
+				7ABBB9D5E91D30D9F990FF2F /* Workspace.swift in Sources */,
+				6F6D806733D2400E37139372 /* Transcript.swift in Sources */,
+				6A22D84C2032512D5BCE82D5 /* NativeAcoustic.swift in Sources */,
+				843E340C85E3890613128536 /* NativeBarbet.swift in Sources */,
+				FE2FB030A4D0841CB8048CFA /* PangolinBPE.swift in Sources */,
+				B2084421698F336C766C773C /* WatchInbox.swift in Sources */,
+				A45EB934141DE3BE3B10B0FD /* WatchDraftViews.swift in Sources */,
+				F012511F6D3B248859DB44B6 /* WatchPacket.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1398278F5B33CAE9D0E0657 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				182EA640380914BF16143BE6 /* WatchUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		12A18B1B2C3BC5142DF387BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BlackBearWatch;
+			target = 7E10BBDB02F8CD62CEC1D383 /* BlackBearWatch */;
+			targetProxy = D5F10B3A7A46842E2994D690 /* PBXContainerItemProxy */;
+		};
+		6E47D082728C2EE53A1C74B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BlackBearLocal;
+			target = B9D23ED12F685D08A392DB4C /* BlackBearLocal */;
+			targetProxy = EED295CC59800F96713AA922 /* PBXContainerItemProxy */;
+		};
+		84B81FB0BC9E6A299EDE855F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BlackBearWatch;
+			target = 7E10BBDB02F8CD62CEC1D383 /* BlackBearWatch */;
+			targetProxy = 99A3774579B7F9CF8CD9CF93 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A8922C0D25512660884BC97A /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				48EBF15084AC8A2D498AE78E /* zh-Hant */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		D9AAA67AE760E31E13F5AAC3 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8CFB05DE3198C205CE7FFDB2 /* zh-Hant */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		03A4EF7FD3B37A2404789CE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.blackbearlocal.watchkitapp.uitests;
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = BlackBearWatch;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		2A66C468FACC02F536AB20B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.blackbearlocal.watchkitapp.uitests;
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = BlackBearWatch;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		3D1183E13F6069C55075D60C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5080953FEEA313CD84CBCE9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BLACKBEAR_REQUIRE_WATCH_MODEL = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 19;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "黑熊聽寫";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "在 Apple Watch 錄下你的聽寫，並在錶上離線辨識。";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.blackbearlocal;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.blackbearlocal.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		7B4E630B76001B97A352FFB9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.blackbearlocal.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BlackBearLocal;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7D7AA375489FCA50F72CE993 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.blackbearlocal.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BlackBearLocal;
+			};
+			name = Debug;
+		};
+		81E478D12C58F54187E56A54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BLACKBEAR_EMBED_PACK = "$(SRCROOT)/.build/embedded-baseline";
+				BLACKBEAR_MODEL_BUDGET_BYTES = 2700000000;
+				BLACKBEAR_NATIVE_ENABLED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 19;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "App/Debug-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "黑熊聽寫";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCameraUsageDescription = "讓你在這台裝置上錄影，並使用 BlackBear 即時顯示字幕。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "讓你在這台裝置上錄音與製作逐字稿。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.blackbearlocal;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		82516D95CC858F0FACCD2E5D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BLACKBEAR_NATIVE_ENABLED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 19;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "App/Release-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "黑熊聽寫";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCameraUsageDescription = "讓你在這台裝置上錄影，並使用 BlackBear 即時顯示字幕。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "讓你在這台裝置上錄音與製作逐字稿。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.blackbearlocal;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8CD2FCBCC3CF9A10DD4CA321 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DDBE6EB419E1EA84A2926F6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E87BA3A9EE96A4524668DD7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E8EA7F5F4F0E5F6DAC73AD23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BLACKBEAR_REQUIRE_WATCH_MODEL = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 19;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "黑熊聽寫";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "在 Apple Watch 錄下你的聽寫，並在錶上離線辨識。";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.blackbearlocal;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.blackbearlocal.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B74BDAE8E24723B9B904B98 /* Build configuration list for PBXNativeTarget "BlackBearUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B4E630B76001B97A352FFB9 /* Release */,
+				7D7AA375489FCA50F72CE993 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		38C21F84D9A767B4B797EA11 /* Build configuration list for PBXNativeTarget "BlackBearWatchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03A4EF7FD3B37A2404789CE9 /* Release */,
+				2A66C468FACC02F536AB20B4 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		932C4C1492ED1C53C9D29604 /* Build configuration list for PBXNativeTarget "NativeVerifier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDBE6EB419E1EA84A2926F6B /* Release */,
+				3D1183E13F6069C55075D60C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC0D009423E2004F51BC9BF0 /* Build configuration list for PBXProject "BlackBearLocal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CD2FCBCC3CF9A10DD4CA321 /* Debug */,
+				E87BA3A9EE96A4524668DD7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DDD54FF765691DDDB4F1CA04 /* Build configuration list for PBXNativeTarget "BlackBearWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5080953FEEA313CD84CBCE9D /* Release */,
+				E8EA7F5F4F0E5F6DAC73AD23 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FD4B50D8DA0DB95EFE817FD3 /* Build configuration list for PBXNativeTarget "BlackBearLocal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82516D95CC858F0FACCD2E5D /* Release */,
+				81E478D12C58F54187E56A54 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		E22B2D098E64E5B645C60656 /* XCLocalSwiftPackageReference "LocalSwiftPackageReference" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ".build/mlx-swift";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5CD1834DDF87F92644A69BBB /* MLX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E22B2D098E64E5B645C60656 /* XCLocalSwiftPackageReference "LocalSwiftPackageReference" */;
+			productName = MLX;
+		};
+		F686D3D9EE2F5124A35FF541 /* MLX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E22B2D098E64E5B645C60656 /* XCLocalSwiftPackageReference "LocalSwiftPackageReference" */;
+			productName = MLX;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C509461C9794FB54C92FAB1A /* Project object */;
+}
