@@ -131,7 +131,7 @@ def main(argv=None):
     src.add_argument("--clips", type=Path)
     p.add_argument("--start", help="first prompt id read in the first session (default: the first prompt)")
     p.add_argument("--corpus", type=Path, action="append",
-                   help="LM corpus file or folder; prompts found in it are refused (default: .build/watch-work/corpus-cv)")
+                   help="LM corpus file or folder; prompts found in it are refused (default: .build/watch-work/corpus)")
     p.add_argument("--min-gap", type=float, default=0.6, help="shortest pause between sentences, seconds")
     p.add_argument("--out", type=Path, required=True)
     a = p.parse_args(argv)
@@ -139,7 +139,7 @@ def main(argv=None):
         p.error("choose a new or empty output folder")
 
     prompts = read_prompts(a.prompts)
-    corpus = a.corpus or [c for c in [root / ".build/watch-work/corpus-cv"] if c.exists()]
+    corpus = a.corpus or [c for c in [root / ".build/watch-work/corpus"] if c.exists()]
     seen = corpus_lines(corpus)
     leaked = [pid for pid, text in prompts if normalize(text) in seen]
     if leaked:
